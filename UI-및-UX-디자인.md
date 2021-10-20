@@ -9,6 +9,17 @@
 </div>
 
 <div> 홈 화면 <br>
-![홈화면](https://raw.githubusercontent.com/osamhack2021/APP_Matseonim_CupHoldings/main/resources/images/screenshot_home.png)
+<img src="https://raw.githubusercontent.com/osamhack2021/APP_Matseonim_CupHoldings/main/resources/images/screenshot_home.png" width="300">
 </div>
 
+<div> 개인 프로필 <br>
+<img src="https://raw.githubusercontent.com/osamhack2021/APP_Matseonim_CupHoldings/main/resources/images/screenshot_profile.png" width="300">
+</div>
+
+<div> 개인정보 수정 <br>
+<img src="https://raw.githubusercontent.com/osamhack2021/APP_Matseonim_CupHoldings/main/resources/images/screenshot_changeprofile.png" width="300">
+</div>
+
+<div> 맞후임 리스트 <br>
+<img src="https://raw.githubusercontent.com/osamhack2021/APP_Matseonim_CupHoldings/main/resources/images/screenshot_mhi.png" width="300">
+</div>
