@@ -3,7 +3,7 @@
 - [홈 페이지](https://github.com/osamhack2021/APP_Matseonim_CupHoldings/wiki)
 
 # '맞선임' 서비스 개요
-- [개발동기 및 앱 소개]
+- [개발동기 및 앱 소개](https://github.com/osamhack2021/APP_Matseonim_CupHoldings/wiki/%EA%B0%9C%EB%B0%9C%EB%8F%99%EA%B8%B0-%EB%B0%8F-%EC%95%B1-%EC%86%8C%EA%B0%9C)
 - [UI UX]
 
 # '맞선임' 서비스 개발
