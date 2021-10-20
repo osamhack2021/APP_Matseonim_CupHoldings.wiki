@@ -18,4 +18,4 @@
 - [웹 앱으로 빌드](https://github.com/osamhack2021/APP_Matseonim_CupHoldings/wiki/%EC%9B%B9-%EC%95%B1%EC%9C%BC%EB%A1%9C-%EB%B9%8C%EB%93%9C)
 
 # 기타
-- [팀원 소개](https://github.com/osamhack2021/APP_Matseonim_CupHoldings/wiki/Cup-Holdings-%ED%8C%80%EC%9B%90-%EC%86%8C%EA%B0%9C)
+- [팀원 소개](https://github.com/osamhack2021/APP_Matseonim_CupHoldings/wiki/%ED%8C%80%EC%9B%90-%EC%86%8C%EA%B0%9C)
