@@ -1,6 +1,6 @@
 [![osamhack2021/APP_Matseonim_CupHoldings](https://raw.githubusercontent.com/osamhack2021/APP_Matseonim_CupHoldings/main/resources/images/logo.png)](https://github.com/osamhack2021/APP_Matseonim_CupHoldings)
 
-- [홈](https://github.com/osamhack2021/APP_Matseonim_CupHoldings/wiki)
+- [HOME](https://github.com/osamhack2021/APP_Matseonim_CupHoldings/wiki)
 
 # 개요
 - [개발동기 및 앱 소개](https://github.com/osamhack2021/APP_Matseonim_CupHoldings/wiki/%EA%B0%9C%EB%B0%9C%EB%8F%99%EA%B8%B0-%EB%B0%8F-%EC%95%B1-%EC%86%8C%EA%B0%9C)
