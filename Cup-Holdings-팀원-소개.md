@@ -1,1 +1,0 @@
-![팀원소개](https://raw.githubusercontent.com/osamhack2021/APP_Matseonim_CupHoldings/main/resources/images/CupHoldings_팀원소개.png)
