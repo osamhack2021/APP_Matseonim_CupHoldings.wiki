@@ -16,11 +16,11 @@
 </tr>
 
 <tr>
-<th> 개인 프로필 <br>
+<th> 개인 프로필 페이지<br>
 <img src="https://raw.githubusercontent.com/osamhack2021/APP_Matseonim_CupHoldings/main/resources/images/screenshot_profile.png" width="300">
 </th>
 
-<th> 개인정보 수정 <br>
+<th> 개인정보 수정 페이지<br>
 <img src="https://raw.githubusercontent.com/osamhack2021/APP_Matseonim_CupHoldings/main/resources/images/screenshot_changeprofile.png" width="300">
 </th>
 
