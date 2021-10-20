@@ -14,16 +14,18 @@
 <img src="https://raw.githubusercontent.com/osamhack2021/APP_Matseonim_CupHoldings/main/resources/images/screenshot_home.png" width="300">
 </th>
 </tr>
-</table>
 
-<div> 개인 프로필 <br>
+<tr>
+<th> 개인 프로필 <br>
 <img src="https://raw.githubusercontent.com/osamhack2021/APP_Matseonim_CupHoldings/main/resources/images/screenshot_profile.png" width="300">
-</div>
+</th>
 
-<div> 개인정보 수정 <br>
+<th> 개인정보 수정 <br>
 <img src="https://raw.githubusercontent.com/osamhack2021/APP_Matseonim_CupHoldings/main/resources/images/screenshot_changeprofile.png" width="300">
-</div>
+</th>
 
-<div> 맞후임 리스트 <br>
+<th> 맞후임 리스트 <br>
 <img src="https://raw.githubusercontent.com/osamhack2021/APP_Matseonim_CupHoldings/main/resources/images/screenshot_mhi.png" width="300">
-</div>
+</th>
+</tr>
+</table>
