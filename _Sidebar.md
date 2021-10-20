@@ -14,8 +14,7 @@
 # 빌드 방법
 
 - [필수 조건](https://github.com/osamhack2021/APP_Matseonim_CupHoldings/wiki/%ED%95%84%EC%88%98-%EC%A1%B0%EA%B1%B4)
-- [안드로이드 앱으로 빌드](https://github.com/osamhack2021/APP_Matseonim_CupHoldings/wiki/%EC%95%88%EB%93%9C%EB%A1%9C%EC%9D%B4%EB%93%9C-%EC%95%B1%EC%9C%BC%EB%A1%9C-%EB%B9%8C%EB%93%9C)
-- [웹 앱으로 빌드](https://github.com/osamhack2021/APP_Matseonim_CupHoldings/wiki/%EC%9B%B9-%EC%95%B1%EC%9C%BC%EB%A1%9C-%EB%B9%8C%EB%93%9C)
+- [앱 빌드 방법](https://github.com/osamhack2021/APP_Matseonim_CupHoldings/wiki/%EC%95%B1-%EB%B9%8C%EB%93%9C-%EB%B0%A9%EB%B2%95)
 
 # 기타
 - [팀원 소개](https://github.com/osamhack2021/APP_Matseonim_CupHoldings/wiki/%ED%8C%80%EC%9B%90-%EC%86%8C%EA%B0%9C)
