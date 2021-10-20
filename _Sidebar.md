@@ -8,7 +8,7 @@
 
 # 개발 정보
 
-- [앱 구조](https://github.com/osamhack2021/APP_Matseonim_CupHoldings/wiki/%EC%95%B1-%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98)
+- [앱 구조](https://github.com/osamhack2021/APP_Matseonim_CupHoldings/wiki/%EC%95%B1-%EA%B5%AC%EC%A1%B0)
 - [데이터 모델](https://github.com/osamhack2021/APP_Matseonim_CupHoldings/wiki/%EB%8D%B0%EC%9D%B4%ED%84%B0-%EB%AA%A8%EB%8D%B8)
 - [클래스 다이어그램](https://github.com/osamhack2021/APP_Matseonim_CupHoldings/wiki/%ED%81%B4%EB%9E%98%EC%8A%A4-%EB%8B%A4%EC%9D%B4%EC%96%B4%EA%B7%B8%EB%9E%A8)
 - [UI 및 UX 디자인](https://github.com/osamhack2021/APP_Matseonim_CupHoldings/wiki/UI-%EB%B0%8F-UX-%EB%94%94%EC%9E%90%EC%9D%B8)
